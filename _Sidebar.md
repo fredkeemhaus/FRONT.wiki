@@ -6,8 +6,7 @@
 - [Demo](https://github.com/fredkeemhaus/FRONT/wiki/Demo)
 
 # 📄 기획서
-- 기획
-- PPT
+- [PPT](https://github.com/fredkeemhaus/FRONT/wiki/PPT)
 - Poster
 
 # ⚙️ 기술 스택
