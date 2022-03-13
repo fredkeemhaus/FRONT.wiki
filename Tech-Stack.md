@@ -7,6 +7,11 @@
 - Axios
 - Socket.io
 
+# Infra - AWS
+- Route53
+- CloudFront
+- S3
+
 # 협업
 - Git/Github
 - Slack
