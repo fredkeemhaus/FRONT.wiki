@@ -10,4 +10,4 @@
 - [Poster](https://github.com/fredkeemhaus/FRONT/wiki/Poster)
 
 # ⚙️ 기술 스택
-- Tech Stack
+- [Tech Stack](https://github.com/fredkeemhaus/FRONT/wiki/Tech-Stack)
