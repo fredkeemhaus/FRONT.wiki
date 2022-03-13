@@ -12,10 +12,36 @@
 - 기획 : 22.02.02 - 22.02.08 (1주)
 - 프로젝트 : 22.02.09 - 22.03.12 (4주)
 
+<table role="table">
+<thead>
+<tr>
+<th align="center">일정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">기획 (22.02.02 - 22.02.08)</td>
+</tr>
+<tr>
+<td align="center">1주차 (22.02.09 - 21.02.16)</td>
+</tr>
+<tr>
+<td align="center">2주차 (21.02.17 - 21.02.24)</td>
+</tr>
+<tr>
+<td align="center">3주차 (21.02.25 - 21.03.04)</td>
+</tr>
+<tr>
+<td align="center">4주차 (21.03.05 - 21.03.12)</td>
+</tr>
+</tbody>
+</table>
+
 # Contributors
 
-```
-Copyright © 2022 Arts in Metaverse
-Front-end Team: 김준영, 김승환
-```
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/45518265?v=4">
+<p><a href="https://github.com/fredkeemhaus">Jun-Yeong Kim</a> <br> Arts in Metaverse Front-End</p>
+
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/22517353?v=4">
+<p><a href="https://github.com/ksh19933"> Seung-Hwan Kim</a> <br> Arts in Metaverse Front-End</p>
 
