@@ -2,7 +2,7 @@
 - [Home](https://github.com/fredkeemhaus/FRONT/wiki)
 
 # 💡 서비스
-- Functinal Specification
+- [Functional Specification](https://github.com/fredkeemhaus/FRONT/wiki/Functional-Speification)
 - Demo
 
 # 📄 기획서
