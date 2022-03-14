@@ -40,8 +40,16 @@
 # Contributors
 
 <img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/45518265?v=4">
-<p><a href="https://github.com/fredkeemhaus">Jun-Yeong Kim</a> <br> Arts in Metaverse Front-End</p>
+<p><a href="https://github.com/fredkeemhaus">Jun-Yeong Kim</a> <br> Arts in Metaverse</p>
 
 <img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/22517353?v=4">
-<p><a href="https://github.com/ksh19933"> Seung-Hwan Kim</a> <br> Arts in Metaverse Front-End</p>
+<p><a href="https://github.com/ksh19933"> Seung-Hwan Kim</a> <br> Arts in Metaverse</p>
 
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/93559998?v=4">
+<p><a href="https://github.com/Yerimi11"> Ye-rim Son</a> <br> Arts in Metaverse</p>
+
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/64356885?v=4">
+<p><a href="https://github.com/Minsoo-Shin"> Min-soo Shin</a> <br> Arts in Metaverse</p>
+
+<img align="left" width="40" height="40" src="https://avatars.githubusercontent.com/u/59682822?v=4">
+<p><a href="https://github.com/gitddabong"> Won-Jong Jeong</a> <br> Arts in Metaverse</p>
