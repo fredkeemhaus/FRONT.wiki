@@ -6,6 +6,7 @@
 - [Demo](https://github.com/fredkeemhaus/FRONT/wiki/Demo)
 
 # 📄 기획서
+- API 문서
 - [PPT](https://github.com/fredkeemhaus/FRONT/wiki/PPT)
 - [Poster](https://github.com/fredkeemhaus/FRONT/wiki/Poster)
 
