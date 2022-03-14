@@ -22,6 +22,7 @@
 - RESTful한 API 구현
 - 도메인 분석 및 DB 설계
 - 유저가 모두 같이 있는 것처럼 느낄 수 있도록 원활한 다자간 통신 구현
+- Nginx API Server, Socket Server, Media Server에 대해 로드밸런싱을 통한 부하 분산 처리
 
 # 📆 개발 기간
 
